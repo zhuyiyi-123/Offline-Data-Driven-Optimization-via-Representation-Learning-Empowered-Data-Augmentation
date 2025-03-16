@@ -1,4 +1,4 @@
-# Offline-Black-box-Optimization-via-Representation-Learning-Empowered-Data-Augmentation
+# Offline Data-Driven Optimization via Representation Learning Empowered Data Augmentation
 
 We propose the Cyclic Predictive Encoder method (CPE) to augment the non-ideal dataset.
 
